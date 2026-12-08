@@ -1,0 +1,27 @@
+# Maven build files
+target/
+
+# Local databases
+data/
+*.mv.db
+*.trace.db
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
