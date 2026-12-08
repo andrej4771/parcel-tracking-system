@@ -118,3 +118,23 @@ curl -i -X PUT \
 ```
 
 Replace `MK00001` with the tracking number returned during registration.
+
+##Invalid Testing
+
+1. Non existent package
+curl -i -X PUT \
+  http://localhost:8080/api/warehouse/shipments/MK99999/tracking \
+  -H "Content-Type: application/json" \
+  -d '{
+    "status": "IN_TRANSIT",
+    "location": "Ohrid"
+  }'
+
+2. Invalid data
+curl -i -X PUT \
+  http://localhost:8080/api/warehouse/shipments/MK00002/tracking \
+  -H "Content-Type: application/json" \
+  -d '{
+    "status": "",
+    "location": "Ohrid"
+  }'
